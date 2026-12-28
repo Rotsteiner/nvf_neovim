@@ -69,5 +69,6 @@
 
   mnw.initLua = ''
 vim.lsp.inlay_hint.enable(True)
+vim.cmd("colorscheme catppuccin")
     '';
 }
